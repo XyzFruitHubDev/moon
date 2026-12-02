@@ -1,1 +1,17 @@
-
+{
+  "overall": "downtime",
+  "version": "Unknown",
+  "robloxVersion": "version-2c6fd5e09aaf4cfa",
+  "robloxSupport": "Not updated",
+  "statusPage": "https://status.example.com",
+  "website": "https://getmoon-416.pages.dev/",
+  "services": [
+    { "name": "Website", "status": "operational" },
+    { "name": "API", "status": "operational" },
+    { "name": "Accounts", "status": "operational" },
+    { "name": "Key System", "status": "downtime" },
+    { "name": "Email", "status": "operational" },
+    { "name": "Updates & Downloads", "status": "downtime" },
+    { "name": "Roblox Compatibility", "status": "downtime", "note": "not updated" }
+  ]
+}

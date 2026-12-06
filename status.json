@@ -6,7 +6,7 @@
   "statusPage": "https://status.example.com",
   "website": "https://getmoon-416.pages.dev/",
   "services": [
-    { "name": "Website", "status": "operational" },
+    { "name": "Website", "status": "downtime" },
     { "name": "API", "status": "operational" },
     { "name": "Accounts", "status": "operational" },
     { "name": "Key System", "status": "downtime" },

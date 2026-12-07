@@ -1,1 +1,1 @@
-download-link-here
+https://github.com/XyzFruitHubDev/MoonDownload/releases/latest/download/moon.zip

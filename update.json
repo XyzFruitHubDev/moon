@@ -1,12 +1,12 @@
 {
-  "LatestVersion": "NaN",
-  "UpdatedAt": "Updated at : 5:59",
-  "Changelog": "eiwfuuwrft3u3uw what ever",
+  "LatestVersion": "1.0.0",
+  "UpdatedAt": "Updated at : 9:13 pm 07-12-26",
+  "Changelog": "Initial Ui release",
   "OlderVersions": [
     {
-      "Version": "older",
-      "UpdatedAt": "Updated at : 4:15",
-      "Changelog": "Previous build snapshot before NaN rollout."
+      "Version": "0.0.0",
+      "UpdatedAt": "Updated at : NaN",
+      "Changelog": "Pretest"
     }
   ]
 }
